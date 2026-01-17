@@ -1,0 +1,18 @@
+{
+  "service": {
+    "id": 1,
+    "name": "TestServiceXSS",
+    "listenPort": 3333,
+    "dstHost": "host.docker.internal",
+    "dstPort": 4444
+  },
+  "api": {
+    "port": 8080,
+    "keys": ["rvzHOWfGwQrGMi4hN35mqgRUzZQibTaMtILu4eKyeSMSAu5bNvwqq8BB9OVkE5zANEOHIga3scnWmqIjG7yoYegmLCkdj4KL"]
+  },
+  "jwt": {
+    "cookies_key": "85lkWc6aTwQg5cwKKJUzSnzDEqin0ID8RBSCiNvpm474I2Ag",
+    "web_session_key": "bGXXwPL81ZxhkELlgAkgoa07tX4aoaWwomArnjzHSwdgyzjH"
+  },
+  "database_path": "data/packets.db"
+}
